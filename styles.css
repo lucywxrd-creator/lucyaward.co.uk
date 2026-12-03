@@ -157,3 +157,5 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 
 /* Smaller header button */
 .nav .btn { font-size: 14px; padding: var(--space-2) var(--space-4); }
+.email-line { padding-top: var(--space-3); border-top: 1px solid var(--line); }
+.panel-calls .contact-email { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--pink-text); text-underline-offset: 3px; }
