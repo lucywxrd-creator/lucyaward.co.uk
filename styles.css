@@ -188,7 +188,7 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 @media (min-width: 760px) {
   .about-grid .about-text { display: contents; }
   .about-grid .about-head { grid-column: 2; grid-row: 1; }
-  .about-grid .about-photo { grid-column: 1; grid-row: 2; align-self: center; }
+  .about-grid .about-photo { grid-column: 1; grid-row: 1 / span 2; align-self: center; }
   .about-grid .about-body { grid-column: 2; grid-row: 2; }
   .about-grid { row-gap: 0; }
 }
