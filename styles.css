@@ -193,3 +193,10 @@ section.block.block-first { padding-top: 0; border-top: 0; }
   .about-grid { row-gap: 0; }
 }
 @media (min-width: 760px) { .about-grid { grid-template-columns: 320px minmax(0, 640px); } .about-photo img { max-width: 320px; } }
+/* Testimonial boxes */
+.quotes { max-width: none; grid-template-columns: 1fr; gap: var(--space-5); }
+@media (min-width: 760px) { .quotes { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .quotes { grid-template-columns: repeat(3, 1fr); } }
+.quote { display: flex; flex-direction: column; padding: var(--space-5); background: var(--paper-raised); border: 1px solid var(--line); border-top: 4px solid var(--sage); border-radius: var(--radius-md); }
+.quote blockquote { font-size: 22px; }
+.quote .quote-link { margin-top: auto; padding-top: var(--space-3); }
