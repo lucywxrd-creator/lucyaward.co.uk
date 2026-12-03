@@ -198,6 +198,6 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 @media (min-width: 760px) { .quotes { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1040px) { .quotes { grid-template-columns: repeat(3, 1fr); } }
 .quote { display: flex; flex-direction: column; padding: var(--space-5); background: var(--paper-raised); border: 1px solid var(--line); border-top: 4px solid var(--sage); border-radius: var(--radius-md); }
-.quote blockquote { font-size: 22px; }
+.quote blockquote { font-size: 24px; }
 .quote .quote-link { margin-top: auto; padding-top: var(--space-3); }
 .quote figcaption a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 3px; }
