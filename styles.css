@@ -203,3 +203,11 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .quote figcaption a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--pink); text-underline-offset: 3px; }
 @media (min-width: 760px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1040px) { .grid-4 { grid-template-columns: repeat(4, 1fr); } }
+
+/* Audit fixes */
+.nav a[aria-current="page"] { text-decoration-color: var(--ink); }
+.faq summary::after { content: "+" / ""; }
+.faq[open] summary::after { content: "\2013" / ""; }
+.actions .text-link { align-self: center; font-weight: 600; color: var(--ink); text-underline-offset: 3px; }
+.hero-page .actions { margin-top: var(--space-5); }
+@media (max-width: 420px) { .nav { gap: 10px; } .nav a { font-size: 14px; } }
