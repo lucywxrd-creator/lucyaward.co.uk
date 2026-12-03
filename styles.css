@@ -161,6 +161,8 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .panel-calls .contact-email { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--pink-text); text-underline-offset: 3px; }
 
 /* Homepage hero photo */
-.hero-intro { display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: var(--space-4); align-items: center; }
+.hero-intro { display: grid; gap: var(--space-5); align-items: center; }
+.hero-photo { order: -1; width: 160px; }
+@media (min-width: 760px) { .hero-photo { order: 0; width: auto; } }
 .hero-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); }
 @media (min-width: 760px) { .hero-intro { grid-template-columns: minmax(0, 1fr) 320px; gap: var(--space-7); } }
