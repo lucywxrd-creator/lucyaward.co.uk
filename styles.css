@@ -186,3 +186,4 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .quote-title { font-size: 20px; margin: 0 0 var(--space-3); }
 .home-more { margin: var(--space-6) 0 0; }
 @media (min-width: 760px) { .about-grid { align-items: center; } }
+@media (min-width: 760px) { .about-grid { align-items: end; } }
