@@ -159,3 +159,11 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .nav .btn { font-size: 14px; padding: var(--space-2) var(--space-4); }
 .email-line { padding-top: var(--space-3); border-top: 1px solid var(--line); }
 .panel-calls .contact-email { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--pink-text); text-underline-offset: 3px; }
+
+/* Folded extras */
+.fold { max-width: none; }
+.fold summary { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+.fold-body { padding-bottom: var(--space-5); }
+.fold-body .price-table { margin-top: var(--space-2); }
+@media (min-width: 760px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .grid-4 { grid-template-columns: repeat(4, 1fr); } }
