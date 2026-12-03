@@ -154,3 +154,6 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .call-list a { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--pink-text); text-underline-offset: 3px; }
 .call-list span { font-size: 15px; line-height: 1.5; color: var(--ink-muted); }
 .contact-include { margin-top: var(--space-7); max-width: 640px; }
+
+/* Smaller header button */
+.nav .btn { font-size: 14px; padding: var(--space-2) var(--space-4); }
