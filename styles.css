@@ -175,3 +175,9 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .fold-body .price-table { margin-top: var(--space-3); }
 .fold-sub { font-size: 18px; margin: var(--space-5) 0 0; }
 @media (max-width: 420px) { .nav { gap: var(--space-3); } .nav a { font-size: 15px; } .nav .btn { padding: var(--space-2) var(--space-3); } }
+
+/* Testimonials */
+.quotes { display: grid; gap: var(--space-6); max-width: 760px; }
+.quote { margin: 0; padding: var(--space-5) 0 0; border-top: 4px solid var(--sage); }
+.quote blockquote { margin: 0 0 var(--space-3); font-family: var(--font-serif); font-size: 24px; line-height: 1.4; }
+.quote figcaption { font-size: 15px; color: var(--ink-muted); }
