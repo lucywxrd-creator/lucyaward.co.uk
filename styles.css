@@ -211,3 +211,5 @@ section.block.block-first { padding-top: 0; border-top: 0; }
 .actions .text-link { align-self: center; font-weight: 600; color: var(--ink); text-underline-offset: 3px; }
 .hero-page .actions { margin-top: var(--space-5); }
 @media (max-width: 420px) { .nav { gap: 10px; } .nav a { font-size: 14px; } }
+
+[hidden] { display: none !important; }
